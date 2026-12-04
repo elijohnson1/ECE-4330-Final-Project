@@ -24,8 +24,6 @@ This project designs and simulates a 36 W asynchronous buck converter for an e-b
 The 200 kHz design was selected over 300 kHz to reduce switching and gate-drive losses. The asynchronous topology was selected over synchronous rectification to reduce cost and control complexity while meeting the efficiency targets.
 
 ## Repository contents
-File names below omit download-added `(1)` suffixes; use the corresponding names in the repository.
-
 | File | Purpose |
 |---|---|
 | `Sim_200khz.plecs` | Ideal 200 kHz model, 100 µH |
