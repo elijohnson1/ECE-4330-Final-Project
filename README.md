@@ -34,7 +34,7 @@ The 200 kHz design was selected over 300 kHz to reduce switching and gate-drive 
 | `Project Work.pdf`, `Project Work Cont..pdf` | Supporting hand calculations |
 | `Final Design Project Report.pdf` | Final IEEE-style report and verification tables |
 | `BOM.csv` | Selected components, supplier and datasheet links, pricing evidence |
-| `Final_Checklist.pdf` | Appendix A verification checklist |
+| `Final Design Checklist.pdf` | Appendix A verification checklist |
 | `Eli Johnson - AI Log.pdf`, `Devin Wint - AI Log.pdf`, `AI Log Link` | AI-use records |
 | PNG waveform and schematic files | Saved simulation evidence |
 
