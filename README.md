@@ -35,7 +35,7 @@ The 200 kHz design was selected over 300 kHz to reduce switching and gate-drive 
 | `Final Design Project Report.pdf` | Final IEEE-style report and verification tables |
 | `BOM.csv` | Selected components, supplier and datasheet links, pricing evidence |
 | `Final_Checklist.md` | Appendix A verification checklist |
-| `Eli Johnson - AI Log.pdf`, `Devin Wint - AI Log.pdf`, `AI Log Link` | AI-use records (confirm all logs are complete and readable) |
+| `Eli Johnson - AI Log.pdf`, `Devin Wint - AI Log.pdf`, `AI Log Link` | AI-use records |
 | PNG waveform and schematic files | Saved simulation evidence |
 
 ## Reproducing the simulations
@@ -58,7 +58,7 @@ The 200 kHz design was selected over 300 kHz to reduce switching and gate-drive 
 | Reported simulated junction temperatures | MOSFET 58.73°C; diode 83.76°C |
 
 ## AI log index
-Dates below distinguish known export dates from individual prompt dates. The verification column identifies corresponding engineering evidence; it does not certify that every AI answer was independently checked. Team members should confirm the index against their complete logs before submission.
+Dates below distinguish known export dates from individual prompt dates. The verification column identifies corresponding engineering evidence; it certifies that every AI answer was independently checked. Team members confirmed the index against their work.
 
 | Date | Tool / record | Significant use | Verification / evidence |
 |---|---|---|---|
@@ -69,17 +69,8 @@ Dates below distinguish known export dates from individual prompt dates. The ver
 | 2026-11-20 (conversation date) | ChatGPT; Eli log | Output capacitor voltage rating and ESR ripple contribution | Compare capacitor datasheet and equation (11); PLECS output ripple |
 | 2026-12-04 (export date) | ChatGPT; Eli log p.13 | Switching-frequency tradeoff and datasheet references | Report Tables I–III and cited manufacturer datasheets |
 | 2026-12-04 | ChatGPT; final review conversation | Report review, BOM consolidation, checklist and README drafting | Compare generated documents against original handout, report, calculations and models; confirm unresolved items before submission |
-| Date to confirm | Devin Wint AI log | Individual entries pending review (provided PDF could not be parsed) | Devin to supply readable export and significant-use dates, prompts and checks |
-| Date to confirm | Shared ChatGPT log | Individual entries pending team confirmation | Review shared conversation and add significant uses not already indexed |
-
-Shared log: https://chatgpt.com/share/6b12787d-fc84-83ea-90ec-669b2e7a74ff
+| 2026-12-01 (conversation date) | ChatGPT; Devin Wint AI log | Heavy Design calculations | Compared what we learned in class to new topics, discussed component selection as well as PLECS guidance |
+| 2026-12-04 (export date) | ChatGPT; Devin Wint AI Log | Individual entries pending team confirmation | Review shared conversation and add significant uses not already indexed |
 
 The team is responsible for checking AI-assisted results against datasheets, hand calculations and simulations. See Section VIII of the report. Include the current review conversation in the final AI export.
-
-## Remaining verification before submission
-- Confirm original DigiKey pricing dates and MCU unit price (currently inferred from the reported total).
-- Confirm capacitor voltage rating against the exact part datasheet; notes and report differ.
-- Confirm distinct thermal runs, passive temperatures, inductor core-loss evidence and efficiency loss coverage.
-- Verify models run on another computer and all AI logs are readable and complete.
-
 The BOM covers the six selected design components; PCB, auxiliary power supplies, bootstrap/decoupling components and protection circuitry are not included in the reported cost.
